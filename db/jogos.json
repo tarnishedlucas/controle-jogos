@@ -1,0 +1,46 @@
+{
+  "jogos": [
+    {
+      "id": "2",
+      "nome_jogo": "Zelda: TotK",
+      "finalizado": "Sim",
+      "horas_jogadas": 140
+    },
+    {
+      "id": "3",
+      "nome_jogo": "Hades 2",
+      "finalizado": "Não",
+      "horas_jogadas": 120
+    },
+    {
+      "id": "4",
+      "nome_jogo": "God of War",
+      "finalizado": "Sim",
+      "horas_jogadas": 89
+    },
+    {
+      "id": "5",
+      "nome_jogo": "Darkest Dungeon",
+      "finalizado": "Não",
+      "horas_jogadas": 2
+    },
+    {
+      "id": "6",
+      "nome_jogo": "Hollow Knight",
+      "finalizado": "Não",
+      "horas_jogadas": 1
+    },
+    {
+      "id": "c664",
+      "nome_jogo": "Hades1",
+      "finalizado": "Não",
+      "horas_jogadas": 10
+    },
+    {
+      "id": "3e8d",
+      "nome_jogo": "Yakuza Kiwami 3",
+      "finalizado": "Não",
+      "horas_jogadas": 0
+    }
+  ]
+}

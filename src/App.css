@@ -1,0 +1,68 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+.Tabela {
+  margin: 2rem auto;
+  border-collapse: collapse;
+}
+.Tabela th,
+.Tabela td {
+  border: 1px solid #ccc;
+  padding: 0.5rem;
+}
+.grafico {
+  max-width: 600px;
+  margin: 2rem auto;
+}
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.top-section {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 40px;
+  align-items: start;
+  margin-top: 30px;
+}
+
+.formulario,
+.tabela-container {
+  border: 1px solid #ccc;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+}
+
+.grafico-container {
+  margin-top: 50px;
+}
+
+.botao-editar {
+  background-color: #007bff !important;
+  border: none !important;
+  text-decoration-color: white !important;
+}
+.botao-editar:hover {
+  background-color: #222 !important;
+}
+.botao-enviar:hover {
+  background-color: #222 !important;
+}
+
+.botao-enviar {
+  background-color: #007bff !important;
+  border: none !important;
+  color: rgb(253, 250, 250) !important;
+}
+
+.botao-excluir {
+  background-color: #dc3545 !important;
+  border: none !important;
+  color: white !important;
+}
