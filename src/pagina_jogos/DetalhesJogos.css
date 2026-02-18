@@ -1,0 +1,77 @@
+.detalhes-jogos {
+  padding: 40px;
+}
+
+.titulo-principal {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.titulo-secao {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.espacamento-topo {
+  margin-top: 40px;
+}
+
+.botao-espacamento {
+  margin-left: 10px;
+}
+
+.nome-link {
+  text-decoration: none;
+  color: #1976d2;
+  font-weight: 500;
+}
+
+.nome-link:hover {
+  text-decoration: underline;
+  color: #0d47a1;
+}
+
+.botao-voltar {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #007bff;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+.detalhes-jogos {
+  padding: 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.botao-voltar {
+  margin-bottom: 20px;
+}
+
+.detalhes-conteudo {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.imagem-jogo {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.descricao-texto {
+  margin-top: 20px;
+  line-height: 1.6;
+}

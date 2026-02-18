@@ -11,6 +11,10 @@ function FormularioJogo({ salvarJogo, jogoEditando }) {
   const [horas, setHoras] = useState(
     jogoEditando ? jogoEditando.horas_jogadas : 0,
   );
+  const [descricao, setDescricao] = useState(
+    jogoEditando ? jogoEditando.descricao : "",
+  );
+  const [img] = useState(jogoEditando ? jogoEditando.img : "");
 
   function enviarForm(evento) {
     evento.preventDefault();
@@ -19,6 +23,8 @@ function FormularioJogo({ salvarJogo, jogoEditando }) {
       nome_jogo: nome,
       finalizado: finalizado,
       horas_jogadas: Number(horas),
+      descricao: descricao,
+      img,
     });
 
     setNome("");
@@ -57,6 +63,12 @@ function FormularioJogo({ salvarJogo, jogoEditando }) {
         />
       </div>
 
+      <textarea
+        placeholder="Descrição do jogo"
+        value={descricao}
+        onChange={(e) => setDescricao(e.target.value)}
+      />
+      <input type="file" value={img} />
       <Button
         label={jogoEditando ? "Editar jogo" : "Adicionar jogo"}
         className="botao-enviar"

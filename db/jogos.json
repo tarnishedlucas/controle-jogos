@@ -4,43 +4,65 @@
       "id": "2",
       "nome_jogo": "Zelda: TotK",
       "finalizado": "Sim",
-      "horas_jogadas": 140
+      "horas_jogadas": 140,
+      "img": "../img/zelda_totk.jpg",
+      "descricao": "Uma aventura épica em mundo aberto onde Link explora os céus e as profundezas de Hyrule, enfrentando desafios, resolvendo puzzles e utilizando habilidades criativas para superar inimigos."
     },
     {
       "id": "3",
       "nome_jogo": "Hades 2",
       "finalizado": "Não",
-      "horas_jogadas": 120
+      "horas_jogadas": 120,
+      "img": "../img/hades2.jpg",
+      "descricao": "Sequência do premiado roguelike, onde Melinoë enfrenta forças do submundo em combates rápidos, progressão constante e narrativa rica inspirada na mitologia grega."
     },
     {
       "id": "4",
       "nome_jogo": "God of War",
       "finalizado": "Sim",
-      "horas_jogadas": 89
+      "horas_jogadas": 89,
+      "img": "../img/gow.jpg",
+      "descricao": "Kratos embarca em uma jornada emocional ao lado de seu filho Atreus, enfrentando deuses e criaturas da mitologia nórdica em combates intensos e cinematográficos."
     },
     {
       "id": "5",
       "nome_jogo": "Darkest Dungeon",
       "finalizado": "Não",
-      "horas_jogadas": 2
+      "horas_jogadas": 2,
+      "img": "../img/dd.jpg",
+      "descricao": "RPG tático sombrio onde o estresse é tão perigoso quanto os inimigos. Gerencie heróis frágeis mentalmente enquanto explora masmorras cheias de horrores cósmicos."
     },
     {
       "id": "6",
       "nome_jogo": "Hollow Knight",
       "finalizado": "Não",
-      "horas_jogadas": 1
+      "horas_jogadas": 1,
+      "img": "../img/hollow.jpg",
+      "descricao": "Metroidvania atmosférico ambientado em um reino subterrâneo decadente. Combates precisos, exploração profunda e trilha sonora marcante definem a experiência."
     },
     {
       "id": "c664",
       "nome_jogo": "Hades1",
       "finalizado": "Não",
-      "horas_jogadas": 10
+      "horas_jogadas": 10,
+      "img": "../img/hades1.jpg",
+      "descricao": "Roguelike de ação rápida onde Zagreus tenta escapar do submundo, enfrentando inimigos variados enquanto fortalece suas habilidades a cada tentativa."
     },
     {
       "id": "3e8d",
       "nome_jogo": "Yakuza Kiwami 3",
       "finalizado": "Não",
-      "horas_jogadas": 0
+      "horas_jogadas": 0,
+      "img": "../img/yakuza3.jpg",
+      "descricao": "Remaster da saga Yakuza, combinando drama intenso, narrativa envolvente e combates de rua com atividades paralelas excêntricas e cheias de personalidade."
+    },
+    {
+      "id": "e670",
+      "nome_jogo": "Blasphemous",
+      "finalizado": "Não",
+      "horas_jogadas": 10,
+      "descricao": "Blasphemous é um jogo de ação e aventura no estilo Metroidvania, desenvolvido pelo estúdio espanhol The Game Kitchen e publicado pela Team17. Lançado em 2019, o título se passa em Cvstodia, uma terra marcada por uma maldição conhecida como O Milagre.\nVocê controla o Penitente, único sobrevivente do massacre do “Sofrimento Silencioso”, preso em um ciclo de morte e renascimento. O objetivo é explorar esse mundo sombrio, enfrentar inimigos brutais em combates hack’n slash desafiadores e desvendar segredos de uma narrativa carregada de simbolismo religioso distorcido e estética gótica.\n",
+      "img": "../img/blas.jpg"
     }
   ]
 }
